@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gaurav Harsh — Full Stack Web Developer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Gaurav Harsh</a>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <main>
+    <section class="hero container fade-in">
+      <div class="hero-inner">
+        <h1>Hi, I'm <span class="accent">Gaurav Harsh</span></h1>
+        <p class="lead">
+          A passionate <strong>Full Stack Web Developer</strong> and <strong>Sales Coach</strong>
+          helping businesses and individuals unlock their potential through high-performance
+          technology and communication.
+        </p>
+        <div class="hero-cta">
+          <a href="portfolio.html" class="btn">View My Work</a>
+          <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="hero-img">
+        <img src="GH-A.jpg" alt="Gaurav Harsh portrait" class="profile-pixel" />
+      </div>
+    </section>
+
+    <!-- ===== Expertise / Badges Section ===== -->
+    <section class="section container center">
+      <h2 class="section-title">Areas of Expertise</h2>
+      <div class="badges">
+        <span><i class="fa-solid fa-code"></i> Full Stack Development</span>
+        <span><i class="fa-solid fa-pen-ruler"></i> UI / UX Design</span>
+        <span><i class="fa-solid fa-chart-line"></i> Sales Strategy</span>
+        <span><i class="fa-solid fa-people-group"></i> Leadership Coaching</span>
+      </div>
+    </section>
+
+    <!-- ===== Scroll Down Indicator ===== -->
+    <div class="scroll-indicator">
+      <i class="fa-solid fa-angles-down"></i>
+    </div>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Gaurav Harsh. All rights reserved.</p>
+      <div class="social">
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <a id="whatsapp-btn" class="whatsapp-btn" href="https://wa.me/your-number-here" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="wa-badge">Chat</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
